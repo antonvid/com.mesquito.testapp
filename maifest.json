@@ -1,0 +1,13 @@
+{
+  "minVersion": 2,
+  "manifestVersion": 2,
+  "appVersion": "v1.0.0",
+  "waf": true,
+  "id": "com.mesquito.testapp",
+  "name": "testapp",
+  "author": "anton",
+  "description": "its my test app innit",
+  "repo": "https://github.com/antonvid/testapp",
+  "icon": "icon.png",
+  "entrypoint": "index.html"
+}
